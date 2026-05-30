@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bible Verses by Emotion</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Bible Verses by Emotion ✝️</h1>
+
+    <p class="subtitle">
+        Choose how you're feeling and receive encouragement from Scripture.
+    </p>
+
+    <div class="buttons">
+
+        <button class="happy" onclick="showCategory('happy')">
+            😊 Happy
+        </button>
+
+        <button class="anxious" onclick="showCategory('anxious')">
+            😟 Anxious
+        </button>
+
+        <button class="thankful" onclick="showCategory('thankful')">
+            🙏 Thankful
+        </button>
+
+        <button class="lonely" onclick="showCategory('lonely')">
+            😔 Lonely
+        </button>
+
+        <button class="angry" onclick="showCategory('angry')">
+            😠 Angry
+        </button>
+
+        <button class="sad" onclick="showCategory('sad')">
+            😢 Sad
+        </button>
+
+    </div>
+
+    <div id="verseCard" class="card hidden">
+
+        <h2 id="categoryTitle"></h2>
+
+        <p id="verseText"></p>
+
+        <button id="nextBtn" onclick="nextVerse()">
+            Next Verse
+        </button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
